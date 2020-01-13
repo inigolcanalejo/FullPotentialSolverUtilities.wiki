@@ -7,7 +7,7 @@ Let us first set the PYTHONPATH for the salome-kratos-converter. The line:
 
 `source /home/inigo/Documents/paths/salomeConverter.sh`
 
-sources the file salomeConverter.sh which contains the following lines:
+sources the file salomeConverter.sh, which contains the following lines:
 
 `if [[ ":$PYTHONPATH:" != *":/home/inigo/software/salomeConverter/salomeConverter:"* ]]; then`  
 `  export PYTHONPATH="$PYTHONPATH:/home/inigo/software/salomeConverter/salomeConverter"`  
