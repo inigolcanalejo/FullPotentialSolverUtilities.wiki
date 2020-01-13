@@ -51,5 +51,5 @@ and run the bash file named simulation.sh using the following command:
 
 `bash simulation.sh`
 
-Learn more about how simulation.sh works in [What does simulation.sh do](https://github.com/inigolcanalejo/FullPotentialSolverUtilities/wiki/What-does-simulation.sh-do%3F)
+Learn more about how simulation.sh works in [What does simulation.sh do](https://github.com/inigolcanalejo/FullPotentialSolverUtilities/wiki/What-does-simulation.sh-do%3F).
 
