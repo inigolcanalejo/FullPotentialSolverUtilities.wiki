@@ -16,3 +16,5 @@ The workflow is basically composed by three modules:
 * First, SALOME generates the meshes and exports them into dat-files.
 * Second, the salome-kratos-converter creates the mdpa-files from the SALOME dat-files.
 * Finally, Kratos runs the simulations.
+
+To learn how to use the workflow check [How to run a 2D mesh refinement study](https://github.com/inigolcanalejo/FullPotentialSolverUtilities/wiki/How-to-run-a-2D-mesh-refinement-study).
