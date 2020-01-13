@@ -1,17 +1,5 @@
 `source settings/parameters.sh` reads the defined parameters. So in order to change the parameters you need to modify this file.
 
-### **ATTENTION!! Indicate the parameters without spaces between the name, the equal and the value.**
-
-The following examples do not work and will give an error:
-
-* `Initial_AOA = 5.0`
-* `Initial_AOA= 5.0`
-* `Initial_AOA =5.0`
-
-Only this will work:
-
-* `Initial_AOA=5.0`
-
 There are three types of parameters:
 
 1. Mesh refinement parameters:
@@ -30,3 +18,15 @@ There are three types of parameters:
 * `Domain_Size_Factor` is the factor by which the domain size is going to be increased
 
 It is also possible to set the size in the far-field, but this is hard coded for some of the cases.
+
+### **ATTENTION!! Indicate the parameters without spaces between the name, the equal and the value.**
+
+The following examples do not work and will give an error:
+
+* `Initial_AOA = 5.0`
+* `Initial_AOA= 5.0`
+* `Initial_AOA =5.0`
+
+Only this will work:
+
+* `Initial_AOA=5.0`
