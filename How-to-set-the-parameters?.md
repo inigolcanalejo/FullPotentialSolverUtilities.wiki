@@ -1,9 +1,21 @@
-`source settings/parameters.sh` reads the defined parameters
+`source settings/parameters.sh` reads the defined parameters. So in order to change the parameters you need to modify this file.
+
+### **ATTENTION!! Indicate the parameters without spaces between the name, the equal and the value.**
+
+The following examples do not work and will give an error:
+
+* `Initial_AOA = 5.0`
+* `Initial_AOA= 5.0`
+* `Initial_AOA =5.0`
+
+Only this will work:
+
+* `Initial_AOA=5.0`
 
 There are three types of parameters:
 
 1. Mesh refinement parameters:
-* `Initial_Airfoil_MeshSize` indicates the initial size of the smallest finite element (typically at the leading and trailing edge)
+* `Initial_Airfoil_MeshSize` indicates the initial size of the smallest element (typically at the leading and trailing edge)
 * `Number_Of_Refinements` is the number of refinements that are going to be performed
 * `Airfoil_Refinement_Factor` is the factor characterizing the refinement
 
