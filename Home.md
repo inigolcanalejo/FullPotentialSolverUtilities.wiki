@@ -1,6 +1,8 @@
 This is a small repository that contains a couple of utilities for the full potential solver developed in Kratos MultiPhysics.
 
-The main goal is to create a workflow in order to verify and validate the implementations in Kratos. Currently the workflow only has been tested in Ubuntu 16.04.
+The main goal is to create a workflow in order to verify and validate the implementations in Kratos. Right now mesh refinement studies (supported both in 2d and 3d) and domain size studies (only supported in 2d) have been implemented. There is also the possibility to add reference solutions from other software or experimental data to the graphs for comparison. 
+
+Currently the workflow only has been tested in Ubuntu 16.04.
 
 # Requirements to run the scripts:
 In order to run the scripts one needs to have the following software installed/downloaded:
