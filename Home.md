@@ -13,9 +13,9 @@ In order to run the scripts one needs to have the following software installed/d
 
 ### How does the workflow work?
 The workflow is basically composed by three modules:
-* SALOME: first SALOME generates the meshes and exports them into dat-files.
-* SALOME-KRATOS-CONVERTER: second, the salome-kratos-converter creates the mdpa-files from the SALOME dat-files.
-* Kratos: finally, kratos runs the simulations.
+* First, SALOME generates the meshes and exports them into dat-files.
+* Second, the salome-kratos-converter creates the mdpa-files from the SALOME dat-files.
+* Finally, kratos runs the simulations.
 
 ### How to run a 2D mesh refinement study:
 In order to use the workflow follow these steps:
