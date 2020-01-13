@@ -8,7 +8,7 @@ The script `scripts/preamble.sh` adds the PYTHONPATHs and LD_LIBRARY_PATHs of th
 
 ### 2. Setting the parameters
 
-* `source settings/parameters.sh` reads the defined parameters. To learn about the different parameters check [How to set the parameters?](https://github.com/inigolcanalejo/FullPotentialSolverUtilities/wiki/parameters.sh).
+* `source settings/parameters.sh` reads the defined parameters. To learn about the different parameters check [How to set the parameters](https://github.com/inigolcanalejo/FullPotentialSolverUtilities/wiki/parameters.sh).
 * `source settings/set_parameters.sh` sets the parameters for the different scripts.
 
 ### 3. Running SALOME
