@@ -19,7 +19,19 @@ The workflow is basically composed by three modules:
 ### How to run a 2D mesh refinement study:
 In order to use the workflow follow these steps:
 1. Install the software indicated in [above](https://github.com/inigolcanalejo/FullPotentialSolverUtilities/wiki#requirements-to-run-the-scripts).
-2. Open MeshRefinement/validation/scripts/preamble.sh. Here we will add the necessary PYTHONPATHs and LD_LIBRARY_PATHs.
+2. Open MeshRefinement/validation/scripts/preamble.sh. Here we will add the necessary PYTHONPATHs and LD_LIBRARY_PATHs. The line:
+
+`source /home/inigo/Documents/paths/salomeConverter.sh`
+
+Sources the file salomeConverter.sh which contains the following lines:
+
+`if [[ ":$PYTHONPATH:" != *":/home/inigo/software/salomeConverter/salomeConverter:"* ]]; then`  
+`  export PYTHONPATH="$PYTHONPATH:/home/inigo/software/salomeConverter/salomeConverter"`  
+`fi`  
+`echo "Path for Salome Converter Set"`
+
+
+
 
 
 
