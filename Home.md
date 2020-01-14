@@ -10,7 +10,9 @@ In order to run the scripts one needs to have the following software installed/d
 * [salome-kratos-converter](https://github.com/philbucher/salome-kratos-converter): this is a tool developed by [Philipp Bucher](https://github.com/philbucher) to create mdpa-files from SALOME dat-files. It can be directly cloned from the repository. I am using the version corresponding to this commit: 28ba7ec9db8e918dfbe01bcbfff115726df1b125
 * [KratosMultiphysics](https://github.com/KratosMultiphysics/Kratos). The 2D examples run from master. The 3D examples are under development and will soon be able to be run from master.
 * [GiD](https://www.gidhome.com/download/developer-versions/linux64/) and/or [ParaView](https://www.paraview.org/) in order to visualize the results.
-* LaTeX in order to create the plots. You can install LaTeX using the command: `sudo apt-get install texlive-full`
+* LaTeX in order to create the plots. You can install LaTeX using the command:   
+
+     `sudo apt-get install texlive-full`
 
 ### How does the workflow work?
 The workflow is basically composed by three modules:
