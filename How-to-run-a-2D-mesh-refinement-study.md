@@ -37,15 +37,9 @@ Note that I am also adding the license of intel mkl in order to use its solvers.
 
 and indicate in which directory you would like to work, i.e. where you would like to save the SALOME mesh dat-files, the mdpas, the gid outputs and the plots.
 
-### 4. Unfortunately, the generation of plots is not completely automatized yet and a given directory tree and files are required. Therefore, copy the following directory:
+### 4. Finally, open a terminal in:
 
-`Plots/2D/plots`
-
-into the directory you have specified in step 3 for your input_dir_path.
-
-### 5. Finally, open a terminal in:
-
-`MeshRefinement/validation`
+`MeshRefinement2D`
 
 and run the bash file named simulation.sh using the following command:
 
