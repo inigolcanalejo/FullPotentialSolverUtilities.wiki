@@ -1,7 +1,7 @@
 In order to use the workflow follow these steps:
 ### 1. Install the software indicated in [here](https://github.com/inigolcanalejo/FullPotentialSolverUtilities/wiki#requirements-to-run-the-scripts).
 
-### 2. Open the file MeshRefinement/validation/scripts/preamble.sh with your preferred editor. 
+### 2. Open the file MeshRefinement2D/scripts/preamble.sh with your preferred editor. 
 
 Here we will add the necessary PYTHONPATHs and LD_LIBRARY_PATHs and we will also set the path where to save the SALOME mesh dat-files, the mdpas, the gid outputs and the plots. 
 
