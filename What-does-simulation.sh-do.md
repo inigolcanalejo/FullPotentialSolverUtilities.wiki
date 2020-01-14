@@ -1,4 +1,4 @@
-`simulation.sh` is the main bash script that is launched in order to run the workflow. It is used both in 2-dimentions (`MeshRefinement/validation/simulation.sh`) and in 3-dimentions (`MeshRefinement3D/simulation.sh`).
+`simulation.sh` is the main bash script that is launched in order to run the workflow. It is used both in 2-dimentions (`MeshRefinement2D/simulation.sh`) and in 3-dimentions (`MeshRefinement3D/simulation.sh`).
 
 In this tutorial we describe what is inside simulation.sh. We recommend to open the file while following this tutorial in order to understand better its content.
 
