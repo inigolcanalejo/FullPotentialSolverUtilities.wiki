@@ -31,7 +31,7 @@ which is:
 
 Note that I am also adding the license of intel mkl in order to use its solvers. This is not a must.
 
-### 3. Still in MeshRefinement/validation/scripts/preamble.sh change the line:
+### 3. Still in MeshRefinement2D/scripts/preamble.sh change the line:
 
 `input_dir_path=/path/to/desired/directory`
 
