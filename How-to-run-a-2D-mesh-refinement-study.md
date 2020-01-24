@@ -41,6 +41,10 @@ Note that I am also adding the license of intel mkl in order to use its solvers.
 
 and indicate in which directory you would like to work, i.e. where you would like to save the SALOME mesh dat-files, the mdpas, the gid outputs and the plots.
 
+By now the preamble.sh file will appear changed in your git repository. In order not to commit the changes in this file you can run:
+
+`git update-index --skip-worktree path/to/preamble.sh`
+
 ### 5. Finally, open a terminal in:
 
 `MeshRefinement2D`
